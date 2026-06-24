@@ -15,7 +15,8 @@ Simular Resultado: Lê o nome da seleção campeã e calcula o prêmio de cada v
 
 O projeto foi modularizado separando cada responsabilidade em um arquivo diferente:
 
-Plaintext├── config.py          # Armazena a string de conexão do Neon DB
+Plaintext
+├── config.py          # Armazena a string de conexão do Neon DB
 ├── conecta.py         # Configura a conexão e inicializa a tabela no banco
 ├── incluir.py         # Função para cadastrar uma nova aposta
 ├── listar.py          # Função para listar apostas usando tabelas Rich
@@ -38,5 +39,6 @@ Abra o terminal e navegue até a pasta onde os arquivos estão salvos:Bashcd cam
 Execute o arquivo principal do menu:Bashpython main.py
 
 ## 🧮 Lógica de Divisão do Prêmio
-A simulação de resultado adota uma divisão proporcional às cotas:O sistema soma todo o dinheiro apostado no banco de dados (o montante total).Soma-se apenas o valor apostado por quem escolheu a seleção vencedora.
+A simulação de resultado adota uma divisão proporcional às cotas:
+O sistema soma todo o dinheiro apostado no banco de dados (o montante total).Soma-se apenas o valor apostado por quem escolheu a seleção vencedora.
 Cada vencedor recebe uma fatia do montante total baseada na sua porcentagem de participação dentro do grupo de ganhadores.
